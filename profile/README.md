@@ -5,6 +5,7 @@ Building **[Olsig](https://olsig.io)** ([한국어](https://olsig.io/ko)) — re
 ## Key Surfaces & Open Assets
 
 - **Olsig Web (EN / KO):** https://olsig.io · https://olsig.io/ko · https://olsig.io/about
-- **Zero-Auth Remote MCP Server (`olsig-mcp@v1.2.0`):** https://github.com/jjongguet-org/olsig-mcp (`https://olsig.io/mcp`)
+- **Zero-Auth Remote MCP Server (`olsig-mcp@v1.5.0`, 22 tools):** https://github.com/jjongguet-org/olsig-mcp (`https://olsig.io/mcp` · `npx -y olsig-mcp`)
 - **MCP Server Card (SEP-2127):** https://olsig.io/.well-known/mcp/server-card.json
-- **Calibration Benchmark (CC-BY-4.0):** Public Brier calibration receipts and historical prediction market accuracy benchmarks published under `CC-BY-4.0` on https://olsig.io.
+- **Prediction Market Calibration Dataset (`CC-BY-4.0`, `1,333` settled):** https://github.com/jjongguet-org/prediction-market-calibration-dataset
+- **Key Research Hubs:** [Calibration Benchmark](https://olsig.io/benchmarks/calibration) · [Polymarket vs Kalshi](https://olsig.io/compare/polymarket-vs-kalshi) · [Fed Rate Odds](https://olsig.io/fed-rate-odds) · [Prediction Arena](https://olsig.io/arena) · [한국어 (KCSC 분리)](https://olsig.io/ko)
